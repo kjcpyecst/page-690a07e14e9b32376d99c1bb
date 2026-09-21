@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "7a06b598f731e287d7f03b3b",
+  "owner": "kjcpyecst",
+  "repo": "page-690a07e14e9b32376d99c1bb",
+  "title": "佛系云(foxicloud)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "690a07e14e9b32376d99c1bb",
+      "a": "佛系云(foxicloud)",
+      "b": "2027最新官网",
+      "entity": "佛系云(foxicloud)",
+      "brand": "佛系云(foxicloud)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "ac56dd78cb4865244d4a4e6b582e9f24c06f50c85abc0c9002a4940d7bc4b1ee",
+      "content": {
+        "primary_entity": "佛系云(foxicloud)",
+        "keyword1": "佛系云(foxicloud)",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_DESCRIPTION": "，围绕设备选择、订阅配置与套餐对比提供简洁实际的内容。基础版适合手机与平板轻度使用，旗舰版兼顾多设备与流媒体，团队版面向高流量与多终端场景。按年付可降低月均成本，订阅导入后即可在常用客户端使用。",
+          "AI_HERO_SUBTITLE": "佛系云多档套餐任选",
+          "AI_HERO_INTRO": "佛系云(foxicloud)提供基础版、旗舰版与团队版三档套餐，月付与年付灵活选择。流量从每月100GB到1000GB，设备数从3台到20台，旗舰版与团队版带高带宽线路和流媒体解锁，适合个人日常、影音娱乐和小团队协作。",
+          "AI_VISUAL_TITLE": "佛系云套餐速览",
+          "AI_HIGHLIGHT_1": "三档套餐按需选择",
+          "AI_HIGHLIGHT_2": "年付月均更省",
+          "AI_HIGHLIGHT_3": "多设备同时在线",
+          "AI_FEATURES_TITLE": "套餐与设备要点",
+          "AI_FEATURES_INTRO": "根据设备数量、月流量与线路偏好选择套餐。",
+          "AI_FEATURE_TITLE_1": "按设备选档",
+          "AI_FEATURE_TEXT_1": "基础版支持3台设备，旗舰版5台，团队版20台，多终端用户优先考虑高设备数套餐。",
+          "AI_FEATURE_TITLE_2": "按月流量匹配",
+          "AI_FEATURE_TEXT_2": "100GB适合轻度浏览，300GB兼顾影音，1000GB应对高频使用与团队共享。",
+          "AI_FEATURE_TITLE_3": "年付更划算",
+          "AI_FEATURE_TEXT_3": "基础版年付¥150、旗舰版¥350、团队版¥850，长期使用选年付可降低月均支出。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，导入订阅后即可使用。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版¥15/月或¥150/年，旗舰版¥35/月或¥350/年，团队版¥85/月或¥850/年。",
+          "AI_GUIDE_TITLE": "使用三步",
+          "AI_GUIDE_INTRO": "从选套餐到配置订阅，三步完成。",
+          "AI_STEP_TITLE_1": "选套餐",
+          "AI_STEP_TEXT_1": "按设备数量和月流量选择基础版、旗舰版或团队版，确认月付或年付。",
+          "AI_STEP_TITLE_2": "查适配",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端版本，核对套餐支持的在线设备数量。",
+          "AI_STEP_TITLE_3": "配订阅",
+          "AI_STEP_TEXT_3": "在客户端中依照文档导入订阅信息，完成后即可连接使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "佛系云套餐对比",
+          "AI_CLOSING_TEXT": "根据设备与流量需求选定套餐，按年付更省月均成本。",
+          "AI_FAQ_ANSWER_1": "按同时在线设备数量选择：3 台以内可选基础版，5 台左右建议旗舰版，设备较多或需要团队共享时考虑团队版，再结合月流量是否够用做最终决定。",
+          "AI_FAQ_ANSWER_2": "订阅信息一般在购买后由服务方提供，将订阅地址或配置导入对应客户端即可，客户端不同操作步骤略有差异，可参照客户端自带的使用文档完成导入。",
+          "AI_FAQ_ANSWER_3": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台同时在线，超出数量时可能需要升级套餐或调整使用设备。",
+          "AI_FAQ_ANSWER_4": "月付灵活适合短期使用，年付折算到每月价格更低，长期使用可以优先考虑年付方案，但建议先按月确认线路和速度是否符合预期。",
+          "AI_FAQ_ANSWER_5": "优先确认当前套餐的节点线路能否满足流媒体或游戏需求：需要游戏加速可考虑旗舰版 IPLC 专线，通用流媒体基础版即可解锁基础内容。",
+          "AI_FAQ_QUESTION_1": "佛系云(foxicloud)套餐怎么选？",
+          "AI_FAQ_QUESTION_2": "订阅信息如何导入客户端？",
+          "AI_FAQ_QUESTION_3": "同时在线设备数量有限制吗？",
+          "AI_FAQ_QUESTION_4": "月付和年付有什么区别？",
+          "AI_FAQ_QUESTION_5": "流媒体和游戏加速该选哪个套餐？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "shltp.cn",
+    "host": "shltp.cn"
+  },
+  "file_hashes": {
+    "index.html": "19485eefd82ed518e76259e9a5d2abb10601ef1db86822dfacc66df01ef984e7",
+    "sitemap.xml": "64e28fd55413a12d6776faa6bdf3a038ae952050f62fc567e22a50b7ca3e973d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "185733cbce25c50f02ae12325ce156e42324aebe94e057faa24a9d546a76437b",
+    "robots.txt": "7cb4c6043dc79724e26d5be74aab739ea921126400ce143fa8ae3fc49e81224e",
+    "da887c21a0f3823148f01dbb1c9b08bb.txt": "749b1ff2006c893fefde23ac484a319ed0c05ad5a7869eb66495d31cc343eb17"
+  },
+  "revision": "122c3cdcd87d79b92299b907e54d5b8ccb27fab7a82d7c25f83ec8114b2e4e46"
+}
